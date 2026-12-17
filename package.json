@@ -1,0 +1,19 @@
+{
+  "name": "fixforge",
+  "version": "1.0.0",
+  "description": "Zero-dependency FIX 4.4 session and order-entry engine: wire codec, sequence recovery, heartbeats, order lifecycle, TCP venue and client",
+  "main": "src/fix.js",
+  "bin": {
+    "fixforge": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "demo": "node src/cli.js demo",
+    "serve": "node src/cli.js serve"
+  },
+  "keywords": ["fix", "fix-protocol", "trading", "order-entry", "session", "fintech"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
